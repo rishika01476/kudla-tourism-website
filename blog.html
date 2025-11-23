@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kudla Tourism – Blogs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="navbar">
+    <h2 style="color:white;">Kudla Tourism</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="blog.html" style="color:#ffd60a;">Blog</a>
+      <a href="stories.html">Travel Stories</a>
+      <a href="guides.html">Guides</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <h2>Blogs & Articles</h2>
+
+  <input type="text" id="searchBar" placeholder="Search blogs..." style="padding:10px;width:260px;margin-bottom:20px;">
+  <select id="categoryFilter" style="padding:10px;width:200px;margin-left:10px;">
+    <option value="all">All Categories</option>
+    <option value="culture">Culture</option>
+    <option value="beach">Beach</option>
+    <option value="food">Food</option>
+    <option value="travel">Travel Tips</option>
+  </select>
+
+  <div class="grid" id="blogContainer">
+
+    <div class="card" data-title="yakshagana" data-category="culture">
+      <img src="./assets/yakshagana.jpg">
+      <div class="content">
+        <h3>Yakshagana – The Cultural Soul</h3>
+        <p>A deep dive into Kudla’s most artistic heritage show.</p>
+        <a href="post.html" class="btn">Read Blog</a>
+      </div>
+    </div>
+
+    <div class="card" data-title="panambur beach" data-category="beach">
+      <img src="./assets/pannambur.jpg">
+      <div class="content">
+        <h3>Panambur – Mangalore's Coastal Pride</h3>
+        <p>Boating, jet ski, camel rides & golden beach vibes.</p>
+        <a href="post.html" class="btn">Read Blog</a>
+      </div>
+    </div>
+
+    <div class="card" data-title="gadbad pabbas ice cream" data-category="food">
+      <img src="./assets/pabbas.jpg">
+      <div class="content">
+        <h3>Pabbas Gadbad – Icon of Kudla</h3>
+        <p>A must-have ice cream experience for every tourist.</p>
+        <a href="post.html" class="btn">Read Blog</a>
+      </div>
+    </div>
+
+    <div class="card" data-title="travel tips kudla" data-category="travel">
+      <img src="./assets/st_marys.jpg">
+      <div class="content">
+        <h3>Top 10 Travel Tips for Kudla</h3>
+        <p>Save time, money & explore like a true local.</p>
+        <a href="post.html" class="btn">Read Blog</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  Designed by <b>Rishika Anchan</b>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

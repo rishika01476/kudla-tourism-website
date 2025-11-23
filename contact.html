@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – Kudla Tourism</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="navbar">
+    <h2 style="color:white;">Kudla Tourism</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="blog.html">Blog</a>
+      <a href="stories.html">Travel Stories</a>
+      <a href="guides.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" style="color:#ffd60a;">Contact</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <h2>Contact Us</h2>
+  <p style="font-size:18px;line-height:1.8;margin-bottom:20px;">
+    Have a question or need travel assistance? Send us a message!
+  </p>
+
+  <input type="text" id="contactName" placeholder="Your Name" style="padding:10px;width:260px;"><br><br>
+  <input type="email" id="contactEmail" placeholder="Your Email" style="padding:10px;width:260px;"><br><br>
+  <textarea id="contactMsg" placeholder="Your Message"
+    style="padding:10px;width:90%;height:120px;"></textarea><br><br>
+
+  <button class="btn" onclick="sendContact()">Send</button>
+
+  <p id="contactStatus" style="margin-top:15px;font-size:18px;color:green;"></p>
+</section>
+
+<footer>
+  Designed by <b>Rishika Anchan</b>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
